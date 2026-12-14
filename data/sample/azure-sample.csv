@@ -1,0 +1,7 @@
+billing_period_start,meter_category,meter_sub_category,resource_id,resource_location,quantity,unit_price,cost_in_billing_currency,pricing_model,tags,subscription_id
+2026-11-01,Virtual Machines,Standard D4s v5,/subscriptions/sample-01/resourceGroups/prod/providers/Microsoft.Compute/virtualMachines/prod-app-01,eastus,730,2.47,1800.00,OnDemand,Environment=prod;CostCenter=eng;Owner=platform,sub-sample-01
+2026-11-01,SQL Database,General Purpose,/subscriptions/sample-01/resourceGroups/prod/providers/Microsoft.Sql/servers/prod-sql/databases/prod-db,eastus,730,1.30,950.00,OnDemand,Environment=prod;CostCenter=platform;Owner=data-team,sub-sample-01
+2026-11-01,Storage,Standard Storage,/subscriptions/sample-01/resourceGroups/prod/providers/Microsoft.Storage/storageAccounts/prodstore,eastus,420,1.00,420.00,OnDemand,Environment=prod;CostCenter=data;Owner=data-team,sub-sample-01
+2026-11-01,Virtual Machines,Standard B2s,/subscriptions/sample-01/resourceGroups/dev/providers/Microsoft.Compute/virtualMachines/dev-01,eastus,730,0.52,380.00,OnDemand,Environment=dev;CostCenter=eng;Owner=web-team,sub-sample-01
+2026-11-01,App Service,Standard S1,/subscriptions/sample-01/resourceGroups/prod/providers/Microsoft.Web/sites/prod-web,eastus,730,0.48,350.00,OnDemand,Environment=prod;CostCenter=eng;Owner=web-team,sub-sample-01
+2026-11-01,Networking,Virtual Network,/subscriptions/sample-01/resourceGroups/prod/providers/Microsoft.Network/virtualNetworks/prod-vnet,eastus,1,300.00,300.00,OnDemand,Environment=prod;CostCenter=platform;Owner=platform,sub-sample-01

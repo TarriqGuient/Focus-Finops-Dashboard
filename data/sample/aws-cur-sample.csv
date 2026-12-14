@@ -1,0 +1,10 @@
+bill_billing_period_start,line_item_product_code,product_service_name,line_item_resource_id,line_item_usage_type,line_item_usage_amount,pricing_unit,pricing_public_on_demand_cost,line_item_unblended_cost,resource_tags_environment,resource_tags_cost_center,resource_tags_owner,line_item_line_item_type,region,sub_account_id
+2026-11-01,AmazonEC2,Compute,i-0prodweb01,BoxUsage:m5.large,730,Hours,4200.00,4200.00,prod,eng,platform,SavingsPlanCoveredUsage,us-east-1,aws-acct-sample-01
+2026-11-01,AmazonEC2,Compute,i-0prodapi02,BoxUsage:m5.xlarge,730,Hours,2800.00,2800.00,prod,eng,platform,Usage,us-east-1,aws-acct-sample-01
+2026-11-01,AmazonRDS,Database,db-prod-01,db.m5.large,730,Hours,2100.00,2100.00,prod,platform,platform,Usage,us-east-1,aws-acct-sample-01
+2026-11-01,AmazonS3,Storage,bucket-prod-data,TimedStorage-ByteHrs,500,GB-Mo,950.00,950.00,prod,data,data-team,Usage,us-east-1,aws-acct-sample-01
+2026-11-01,AmazonEC2,Compute,i-0devtest01,BoxUsage:t3.medium,730,Hours,650.00,650.00,dev,eng,web-team,Usage,us-east-1,aws-acct-sample-01
+2026-11-01,AmazonEC2,Storage,vol-unattached-01,EBS:VolumeUsage.gp3,400,GB-Mo,400.00,400.00,prod,platform,platform,Usage,us-east-1,aws-acct-sample-01
+2026-11-01,AmazonVPC,Networking,nat-prod-01,NatGateway-Hours,730,Hours,550.00,550.00,prod,platform,platform,Usage,us-east-1,aws-acct-sample-01
+2026-11-01,AmazonLambda,Compute,lambda-prod-jobs,Lambda-GB-Second,1200000,GB-Seconds,300.00,300.00,prod,data,data-team,Usage,us-east-1,aws-acct-sample-01
+2026-11-01,AmazonCloudFront,Networking,dist-prod-01,Requests,8500000,Requests,500.00,500.00,prod,eng,web-team,Usage,us-east-1,aws-acct-sample-01

@@ -1,0 +1,12 @@
+flowchart LR
+    A[AWS CUR<br/>sample CSV] --> N[focus_normalizer.py<br/>Python + pandas]
+    B[Azure Cost Mgmt<br/>sample CSV] --> N
+    C[GCP BigQuery export<br/>sample CSV] --> N
+    N --> D[FOCUS 1.1 Parquet<br/>data/focus/]
+    N --> E[FOCUS CSV<br/>examples/]
+    D --> F[DuckDB<br/>local, $0]
+    D --> G[Athena + Glue<br/>AWS, Terraform]
+    F --> H[SQL 01-06<br/>provider-agnostic]
+    G --> H
+    H --> I[Streamlit Dashboard<br/>KPIs + charts]
+    I --> J[Decisions<br/>cut / commit / right-size]

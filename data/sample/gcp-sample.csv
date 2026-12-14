@@ -1,0 +1,6 @@
+billing_period_start,service_description,sku_description,resource_name,region,usage_amount,usage_unit,cost,cost_type,labels,project_id
+2026-11-01,Compute Engine,Custom Instance Core running in Americas,prod-worker-01,us-central1,730,Hours,1200.00,regular,Environment=prod;CostCenter=eng;Owner=platform,gcp-project-sample-01
+2026-11-01,Cloud SQL,MySQL db-n1-standard-2 running in Americas,prod-sql-01,us-central1,730,Hours,650.00,regular,Environment=prod;CostCenter=platform;Owner=data-team,gcp-project-sample-01
+2026-11-01,Cloud Storage,Standard Storage US Multi-Region,prod-bucket-01,us,280,GB-Mo,280.00,regular,Environment=prod;CostCenter=data;Owner=data-team,gcp-project-sample-01
+2026-11-01,BigQuery,Analysis,prod-analytics-01,us,420,GB,420.00,regular,Environment=prod;CostCenter=data;Owner=data-team,gcp-project-sample-01
+2026-11-01,Kubernetes Engine,Cluster Management Fee,prod-gke-01,us-central1,1,Cluster,300.00,regular,Environment=prod;CostCenter=platform;Owner=platform,gcp-project-sample-01
