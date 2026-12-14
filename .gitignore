@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+*.duckdb
+*.parquet
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+.env
+*.pem
+*.key
+data/focus/
