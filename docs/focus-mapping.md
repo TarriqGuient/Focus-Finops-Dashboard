@@ -3,7 +3,7 @@
 Source spec: FinOps Open Cost and Usage Specification (FOCUS) 1.1.
 Rule for every row: **BilledCost is the source of truth.** ListCost, ContractedCost, and EffectiveCost are derived / shown for context, never invented to make totals match.
 
-## Core columns (25) — every normalized row has these
+## Core columns (30) — every normalized row has these
 
 | FOCUS column | Type | Notes |
 |---|---|---|
@@ -13,7 +13,7 @@ Rule for every row: **BilledCost is the source of truth.** ListCost, ContractedC
 | PublisherName | string | Same as ProviderName in v1 |
 | InvoiceIssuerName | string | `Amazon Web Services, Inc.` / `Microsoft Corporation` / `Google LLC` |
 | ServiceName | string | e.g. `Amazon Elastic Compute Cloud - Compute`, `Virtual Machines`, `Compute Engine` |
-| ServiceCategory | string | `Compute`, `Storage`, `Database`, `Networking`, `AI / ML` |
+| ServiceCategory | string | `Compute`, `Storage`, `Database`, `Networking`, Data Analytics` in v1 sample; `AI / ML` planned` |
 | ResourceId | string | Provider resource ID / ARN / resource ID |
 | ResourceName | string | Human name, e.g. `prod-web-01` |
 | ResourceType | string | e.g. `EC2 Instance`, `Virtual Machine`, `VM Instance` |
@@ -84,3 +84,4 @@ Every sample row has all three tags. A row with a missing tag is a data-quality 
 3. Charge period is monthly in v1. No daily FOCUS rows yet.
 4. Currency is USD only in v1.
 5. Sample data is synthetic. Totals are internally consistent, not a real bill.
+6. Azure ListCost uses rounded sample unit prices and may differ from BilledCost by a few dollars; BilledCost is authoritative.
