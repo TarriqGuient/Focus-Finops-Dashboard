@@ -39,7 +39,7 @@ Pace: same as Waste Finder — 30–60 min/day, job search first. No session on 
 
 ### Week 1 — Data + FOCUS (Dec 14–20): prove the normalization
 - **S1 Mon Dec 14 — Repo + sample data:** Create GitHub repo `focus-finops-dashboard`, push starter pack from this plan. Review the 3 sample files, confirm totals: $19,500. Daytime session, before the 8pm commissary shift.
-- **S2 Tue Dec 15 — FOCUS mapping:** Fill in `docs/focus-mapping.md` provider-by-provider. Decide the 25 core columns, tag taxonomy (Environment, CostCenter, Owner).
+- **S2 Tue Dec 15 — FOCUS mapping:** Fill in `docs/focus-mapping.md` provider-by-provider. Decide the 30 core columns, tag taxonomy (Environment, CostCenter, Owner).
 - **S3 Wed Dec 16 — Normalizer, AWS:** `src/focus_normalizer.py` — AWS CUR → FOCUS. Test: AWS total still $12,450 after mapping.
 - **S4 Sun Dec 20 — Normalizer, Azure + GCP:** Same script, Azure + GCP paths. Test: grand total $19,500, no rows dropped, no negative costs.
 
