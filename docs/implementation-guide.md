@@ -33,7 +33,7 @@ If a total doesn't match, stop — the normalizer is wrong, not the data. See `d
 
 ## Adding a new provider
 1. Add a `normalize_<provider>()` function in `src/focus_normalizer.py`.
-2. Map every source column to the 25 core FOCUS columns in `docs/focus-mapping.md` first — code second.
+2. Map every source column to the 30 core FOCUS columns in `docs/focus-mapping.md` first — code second.
 3. Add sample rows + a totals test in `tests/test_normalizer.py`.
 
 ## AWS path (Terraform — plan-only in v1)
